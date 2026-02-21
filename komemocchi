@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【公式】こめもっち - 楽天1位・満足度98%の完全無添加米粉パン</title>
+    <meta name="description" content="楽天市場パンランキング第1位！満足度98%以上の米粉100％パン「こめもっち」。熊本県産ミズホチカラ、白神こだま天然酵母など7つの安心素材のみを使用。グルテンフリー、砂糖・卵・乳製品不使用。">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Zen Kaku Gothic New', sans-serif; color: #4a2c2a; scroll-behavior: smooth; line-height: 1.8; }
+        .font-maru { font-family: 'Zen Maru Gothic', sans-serif; }
+        .text-accent { color: #f27400; }
+        .bg-accent { background-color: #f27400; }
+        .bg-deep-red { background-color: #580000; }
+        .section-title { position: relative; display: inline-block; padding-bottom: 12px; }
+        .section-title::after { content: ''; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: 80px; height: 4px; background: #f27400; border-radius: 2px; }
+    </style>
+</head>
+<body class="bg-[#fffcf9]">
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm border-b border-orange-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-[#580000] font-maru">こめもっち</h1>
+            <a href="#purchase" class="bg-accent text-white px-6 py-2 rounded-full font-bold hover:scale-105 transition shadow-md text-sm">ご購入はこちら</a>
+        </div>
+    </header>
+
+    <section class="relative bg-gradient-to-b from-orange-50 to-white pt-12 pb-20">
+        <div class="container mx-auto px-4 text-center">
+            <div class="inline-flex items-center bg-white text-accent border border-accent px-4 py-1 rounded-full text-xs md:text-sm font-bold mb-6 shadow-sm">
+                🏆 楽天市場 パンランキング 第1位入賞 (2025.5.22)
+            </div>
+            <h2 class="text-4xl md:text-6xl font-bold font-maru leading-tight mb-8 text-[#580000]">
+                からだにやさしく、<br>こころもよろこぶ米粉パン
+            </h2>
+            <p class="text-lg text-gray-700 font-bold mb-10">
+                小麦粉・添加物・砂糖・卵・乳・遺伝子組換食品を<br class="md:hidden">一切不使用
+            </p>
+            <div class="max-w-4xl mx-auto relative">
+                <img src="https://placehold.jp/1200x600.png?text=Premium+Rice+Bread+Mochi" alt="こめもっちの米粉パン" class="rounded-3xl shadow-2xl border-8 border-white">
+                <div class="absolute -bottom-6 left-1/2 transform -translate-x-1/2 flex gap-4 w-full justify-center">
+                    <div class="bg-white p-4 rounded-xl shadow-lg border-t-4 border-accent text-center min-w-[120px]">
+                        <p class="text-[10px] text-gray-500 font-bold">総合評価</p>
+                        <p class="text-2xl font-bold text-accent font-maru">4.76</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-lg border-t-4 border-accent text-center min-w-[120px]">
+                        <p class="text-[10px] text-gray-500 font-bold">満足度</p>
+                        <p class="text-2xl font-bold text-accent font-maru">98%以上</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-white border-y border-orange-50">
+        <div class="container mx-auto px-4 flex flex-wrap justify-center gap-8 text-center">
+            <div class="max-w-[250px]">
+                <p class="text-xs font-bold text-gray-400 mb-2">雑誌「Hanako」朝食特集掲載</p>
+                <p class="text-sm font-bold">からだにやさしい朝食として紹介</p>
+            </div>
+            <div class="max-w-[250px]">
+                <p class="text-xs font-bold text-gray-400 mb-2">FOOD SHIFTセレクション入賞</p>
+                <p class="text-sm font-bold">農林水産省主催のアワードを受賞</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-[#fffaf5]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold font-maru text-[#580000] section-title">こめもっちが選ばれる12の理由</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 max-w-6xl mx-auto">
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">1</span>
+                        <h3 class="text-xl font-bold">もっちもちでおいしい</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=Mochi+Texture" alt="もっちり食感" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">密度の高いもっちり米粉パン。一度食べればやみつきに！米粉ならではの食感を存分に味わえます。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">2</span>
+                        <h3 class="text-xl font-bold">グルテンフリー米粉100%</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=Gluten+Free+100" alt="グルテンフリー" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">小麦粉（グルテン）を一切使用しておりません。同じ工場内にも小麦は一切持ち込んでいません。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition border-2 border-accent">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">3</span>
+                        <h3 class="text-xl font-bold text-accent">無添加・安心素材のみ</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=All+Natural+Ingredients" alt="無添加素材" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">余計なものは一切入れない。厳選された7つの安心素材だけで作っています。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition text-gray-400">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-gray-400 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">4</span>
+                        <h3 class="text-xl font-bold text-gray-700">砂糖不使用</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=No+Sugar" alt="砂糖不使用" class="rounded-xl mb-4 grayscale">
+                    <p class="text-sm text-gray-600">砂糖は一切使わず、代わりにアカシアはちみつを使用。お米と酵母の自然な甘みが楽しめます。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">5</span>
+                        <h3 class="text-xl font-bold">卵・乳不使用</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=Egg+Milk+Free" alt="アレルギー対応" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">日本人に多い食物アレルギーである卵・乳を使用していません。アレルギー体質のお子様にもおススメです。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition border-2 border-orange-200">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">6</span>
+                        <h3 class="text-xl font-bold">レンチン1分で簡単</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=Quick+Microwave" alt="時短調理" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">1つずつラップ包みでお届け。冷凍庫から出してそのままレンジで約1分チンするだけでふわふわに。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">7</span>
+                        <h3 class="text-xl font-bold">腹持ちが良くて満足感</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=High+Satiety" alt="腹持ち抜群" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">小ぶりですが中身がぎゅっと詰まっています。密度が高く、1個でもしっかり朝食になります。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">8</span>
+                        <h3 class="text-xl font-bold text-sm">届いたままで保管可能</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=Ziploc+Packaging" alt="保管が簡単" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">厚手で乾燥を防ぐ「冷凍用ジップロック」に入れたままお届け。そのまま冷凍庫に入れるだけです。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">9</span>
+                        <h3 class="text-xl font-bold">冷凍で1か月以上保存</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=Long+Shelf+Life" alt="長期保存" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">賞味期限は製造から90日間。食品衛生センターの最近検査でも陰性が報告されています。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">10</span>
+                        <h3 class="text-xl font-bold">米粉パンのプロが監修</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=Expert+Supervision" alt="プロ監修" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">人気米粉パン教室「パンcafe日和+」代表・右下敦子先生監修のとっておきレシピで作っています。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">11</span>
+                        <h3 class="text-xl font-bold text-pink-500">子供に大人気</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=Kids+Love+It" alt="子供の笑顔" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">「子供が取り合うほど食べてくれました」などレビュー多数。離乳食完了期から安心して食べられます。</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-accent text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-4">12</span>
+                        <h3 class="text-xl font-bold">栄養価が高い</h3>
+                    </div>
+                    <img src="https://placehold.jp/400x250.png?text=Nutritional+Value" alt="高栄養" class="rounded-xl mb-4">
+                    <p class="text-sm text-gray-600">アミノ酸スコアは驚きの「65点」！小麦パン（38点）より高く、食後の血糖値上昇も緩やかです。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="materials" class="py-24 bg-white">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="text-center mb-20">
+                <p class="text-accent font-bold mb-4 font-maru">余計なものは一切入れない</p>
+                <h2 class="text-3xl md:text-5xl font-bold font-maru text-[#580000] section-title">こだわりの7つの安心素材</h2>
+                <p class="mt-6 text-gray-600">添加物ゼロ。厳選した素材の力だけで、もっちりおいしく焼き上げています。</p>
+            </div>
+
+            <div class="space-y-32">
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.jp/600x400.png?text=Kyushu+Premium+Rice+Flour" alt="九州産米粉ミズホチカラ" class="rounded-[40px] shadow-2xl">
+                    </div>
+                    <div class="md:w-1/2">
+                        <span class="text-accent font-bold text-6xl opacity-20 font-maru italic">01</span>
+                        <h3 class="text-2xl font-bold mb-6 -mt-8">九州産米100%の「ミズホチカラ」</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            美味しい米粉パンのために研究をかさねて作られた、米粉パン専用の品種「ミズホチカラ」を使用しています。一般的な米粉とは異なり、グルテンなしでもお米本来の甘みと、ふっくらもちもちの食感を実現できます。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row-reverse items-center gap-12 lg:gap-20">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.jp/600x400.png?text=Setouchi+Natural+Salt" alt="瀬讃の塩" class="rounded-[40px] shadow-2xl">
+                    </div>
+                    <div class="md:w-1/2">
+                        <span class="text-accent font-bold text-6xl opacity-20 font-maru italic">02</span>
+                        <h3 class="text-2xl font-bold mb-6 -mt-8">瀬戸内海の「瀬讃の塩」</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            瀬戸内海の海水を、職人が特別の平釜でじっくりと炊き上げたこだわりの塩です。まろやかな味わいがお米の旨味を最大限に引き出し、味の輪郭を整えます。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.jp/600x400.png?text=Acacia+Honey" alt="アカシアはちみつ" class="rounded-[40px] shadow-2xl">
+                    </div>
+                    <div class="md:w-1/2">
+                        <span class="text-accent font-bold text-6xl opacity-20 font-maru italic">03</span>
+                        <h3 class="text-2xl font-bold mb-6 -mt-8 text-accent">砂糖不使用。アカシアはちみつの自然な甘み</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            白砂糖は一切使わず、ハンガリー産の高品質なアカシアはちみつで甘みをつけています。
+                        </p>
+                        <p class="text-sm text-gray-500 italic">
+                            砂糖よりヘルシーで、ビタミン、ミネラル、アミノ酸、酵素といった栄養素が豊富に含まれているのも特徴です。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row-reverse items-center gap-12 lg:gap-20">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.jp/600x400.png?text=Shirakami+Kodama+Yeast" alt="白神こだま天然酵母" class="rounded-[40px] shadow-2xl">
+                    </div>
+                    <div class="md:w-1/2">
+                        <span class="text-accent font-bold text-6xl opacity-20 font-maru italic">04</span>
+                        <h3 class="text-2xl font-bold mb-6 -mt-8">世界遺産から届いた「白神こだま天然酵母」</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            世界自然遺産・白神山地のブナ原生林から選ばれた、添加物一切なしの純粋培養酵母です。この酵母が、こめもっち特有のほんのりとした自然な甘みを生み出します。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.jp/600x400.png?text=Nutritious+Rice+Oil" alt="国産米油" class="rounded-[40px] shadow-2xl">
+                    </div>
+                    <div class="md:w-1/2">
+                        <span class="text-accent font-bold text-6xl opacity-20 font-maru italic">05</span>
+                        <h3 class="text-2xl font-bold mb-6 -mt-8">細胞の健康を助ける「国産米油」</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            新鮮な米ぬかと胚芽から生まれた、100%お米原料の油です。
+                        </p>
+                        <p class="text-sm font-bold text-[#580000]">
+                            抗酸化作用のある「γ-オリザノール」や、ビタミンE、植物ステロールなど、天然の栄養素がたっぷりと含まれています。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row-reverse items-center gap-12 lg:gap-20">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.jp/600x400.png?text=Natural+Psyllium+Fiber" alt="サイリウム" class="rounded-[40px] shadow-2xl">
+                    </div>
+                    <div class="md:w-1/2">
+                        <span class="text-accent font-bold text-6xl opacity-20 font-maru italic">06</span>
+                        <h3 class="text-2xl font-bold mb-6 -mt-8 text-accent">ごぼうの15倍！食物繊維豊富なサイリウム</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            オオバコ科の植物の種皮を砕いた天然の食物繊維です。
+                        </p>
+                        <p class="text-gray-600 leading-relaxed">
+                            カタカナの名前ですが、化学的なものではなく100%植物由来なのでご安心ください。パンをふっくらさせ、冷凍・解凍後のパサつきを抑えてもっちり感をキープする役割も果たしています。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.jp/600x400.png?text=Pure+Mineral+Water" alt="ミネラル豊富な水" class="rounded-[40px] shadow-2xl">
+                    </div>
+                    <div class="md:w-1/2">
+                        <span class="text-accent font-bold text-6xl opacity-20 font-maru italic">07</span>
+                        <h3 class="text-2xl font-bold mb-6 -mt-8">厳しい基準をクリアした「ミネラル豊富な水」</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            パン作りにおいて水は非常に重要です。厳しい水質基準を通過した、ミネラルをバランスよく含む水を使用することで、素材の風味を最大限に引き出しています。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-32 p-10 md:p-16 bg-orange-50 rounded-[60px] text-center border-4 border-white shadow-xl">
+                <div class="flex justify-center mb-8">
+                    <span class="text-5xl">👨‍🍳👩‍🍳</span>
+                </div>
+                <h3 class="text-2xl md:text-3xl font-bold mb-8 text-[#580000] font-maru">東京・国分寺にて、スタッフ8名で丁寧に手作り</h3>
+                <p class="text-gray-700 leading-relaxed max-w-3xl mx-auto text-lg">
+                    私たちの工場には<strong>小麦を一切持ち込みません</strong>。アレルギーをお持ちの方、からだを大切にしたい方のために、ひとつひとつ心を込めて手作りしています。安心しておいしくお召し上がりください。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="purchase" class="py-24 bg-deep-red text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold font-maru mb-12">安心と美味しさをお届けします</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-16 text-[#4a2c2a]">
+                <div class="bg-white p-10 rounded-[40px] shadow-2xl">
+                    <h3 class="text-xl font-bold mb-4">10個セット</h3>
+                    <p class="text-4xl font-bold text-accent font-maru mb-8">¥3,980<span class="text-sm font-normal">（送料込）</span></p>
+                    <a href="#" class="block bg-accent text-white py-4 rounded-full font-bold shadow-lg hover:brightness-110">楽天で購入</a>
+                </div>
+                <div class="bg-white p-10 rounded-[40px] shadow-2xl border-4 border-yellow-400 relative transform scale-105">
+                    <div class="absolute -top-5 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-deep-red px-6 py-1 rounded-full text-xs font-bold shadow">一番人気！</div>
+                    <h3 class="text-xl font-bold mb-4">20個セット</h3>
+                    <p class="text-4xl font-bold text-accent font-maru mb-8">¥7,480<span class="text-sm font-normal">（送料込）</span></p>
+                    <a href="#" class="block bg-accent text-white py-4 rounded-full font-bold shadow-lg hover:brightness-110">楽天で購入</a>
+                </div>
+                <div class="bg-[#fef2f2] p-10 rounded-[40px] shadow-2xl">
+                    <h3 class="text-xl font-bold mb-2">定期購入</h3>
+                    <p class="text-accent font-bold text-sm mb-4">ずっと5%OFFでお得！</p>
+                    <p class="text-4xl font-bold text-[#580000] font-maru mb-8">¥3,780<span class="text-sm font-normal text-gray-500">/10個あたり</span></p>
+                    <a href="#" class="block bg-deep-red text-white py-4 rounded-full font-bold shadow-lg hover:brightness-110">定期便を申し込む</a>
+                </div>
+            </div>
+            
+            <p class="text-sm opacity-80 max-w-2xl mx-auto">
+                ※商品はクール宅急便でお届け。不備があった場合は全額返金・再送を保証いたします。
+            </p>
+        </div>
+    </section>
+
+    <footer class="bg-white py-16 border-t border-orange-100">
+        <div class="container mx-auto px-4 text-center">
+            <span class="text-3xl font-bold text-deep-red font-maru mb-6 block">こめもっち</span>
+            <p class="text-sm text-gray-500 mb-8 font-bold">合同会社HatchBee</p>
+            <div class="flex justify-center gap-6 text-xs text-gray-500 font-bold mb-8">
+                <a href="#" class="hover:text-accent underline">特定商取引法</a>
+                <a href="#" class="hover:text-accent underline">プライバシーポリシー</a>
+                <a href="#" class="hover:text-accent underline">利用規約</a>
+            </div>
+            <p class="text-[10px] text-gray-300">© 2026 こめもっち All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
